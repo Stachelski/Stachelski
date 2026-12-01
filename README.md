@@ -34,9 +34,11 @@
 ---
 
 ### 📌 Featured Projects
+- **[dark-shorts-bot](https://github.com/Stachelski/dark-shorts-bot)** — Automated vertical video pipeline with Gemini AI, local cloned voice (`OmniVoice GGUF`), `HyperFrames 2.5D`, and RTX NVENC rendering.
+- **[gta6-auto-clipper](https://github.com/Stachelski/gta6-auto-clipper)** — Livestream auto-clipper with DVR extraction, `faster-whisper` captions, split facecam detection, jump-cuts, and audio-peak zoom.
+- **[mexc-trading-bot](https://github.com/Stachelski/mexc-trading-bot)** — Autonomous BTC/USDT futures engine (`Argon Quant v5.0`) with Risk Guard (`VaR`/`CVaR`) and historical backtesting.
 - **[microservices-java](https://github.com/Stachelski/microservices-java)** — Microservices architecture built with Java & Spring Boot 4.
-- **[Cenourinha-em-Apuros](https://github.com/Stachelski/Cenourinha-em-Apuros)** — Game project developed in Python.
-- **[Site-Pessoal](https://github.com/Stachelski/Site-Pessoal)** — Personal portfolio website.
+- **[Cenourinha-em-Apuros](https://github.com/Stachelski/Cenourinha-em-Apuros)** — 2D game developed in Python.
 
 ---
 
